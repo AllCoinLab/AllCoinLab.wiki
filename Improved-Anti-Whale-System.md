@@ -28,7 +28,7 @@ Anti Whale System can work properly ONLY IF token amount in pair is close to the
 And token amount in pair can be small in below situations:  
 1. Burned 99% of the tokens  
 2. Token is bought so much to make token amount in pair reduced to 1 / 1000  
-which is not that rare.  
+Those situations are not that rare.  
 
 So in conclusion,  
 Anti Whale System should be based on token amount in pair.  
