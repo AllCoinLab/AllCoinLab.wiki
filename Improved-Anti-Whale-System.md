@@ -26,8 +26,10 @@ but A can STILL make price impact of around 10%
 As you can see in above example,  
 Anti Whale System can work properly ONLY IF token amount in pair is close to the total supply.  
 And token amount in pair can be small in below situations:  
+
 1. Burned 99% of the tokens  
 2. Token is bought so much to make token amount in pair reduced to 1 / 1000  
+
 Those situations are not that rare.  
 
 So in conclusion,  
