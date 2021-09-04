@@ -2,22 +2,22 @@ All tokens use 'Anti Whale System' based on total supply.
 It is okay. but not enough.  
 
 For example,  
-total supply
+total supply  
 1 000 000  
-token amount in pair
-  100 000
-A has
+token amount in pair  
+  100 000  
+A has  
    10 000
 
 in this case, A has 1% of the total supply  
 and also can make price impact of around 10%  
 
 but in example,
-total supply
+total supply  
 1 000 000  
-token amount in pair
-    1 000
-A has
+token amount in pair  
+    1 000  
+A has  
       100
 
 in this case, A has 0.01% of the total supply
@@ -32,4 +32,4 @@ which is not that rare.
 
 So in conclusion,  
 Anti Whale System should be based on token amount in pair.  
-With this method, I have made 'Improved Anti Whale System'
+With this method, I have made 'Improved Anti Whale System'  
