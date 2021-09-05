@@ -11,3 +11,5 @@ And these also makes this token first & original of 'token with multiple unique 
 
 Here will be the description for the unique features  
 as well as other improved features and etc
+
+Check menu at the right side for the details for the each things  
